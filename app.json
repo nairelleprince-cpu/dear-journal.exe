@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Dear Journal.exe",
+    "slug": "dear-journal-exe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "dearjournalexe",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#FFD6EB"
+    },
+    "android": {
+      "package": "com.dearjournal.exe",
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFD6EB"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.dearjournal.exe",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Dear Journal.exe to unlock C:\\Journal with biometrics."
+        }
+      ]
+    ]
+  }
+}
